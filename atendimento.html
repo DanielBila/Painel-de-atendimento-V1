@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Atendimento</title>
+  <meta name="description" content="Painel com a senha chamada, próximas senhas e avisos.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="marca">
+      <img class="marca-logo" src="img/logo.svg" alt="Logotipo da Central Atende Mais" width="56" height="56">
+      <div>
+        <h1 class="marca-nome">Central Atende Mais</h1>
+        <p class="marca-subtitulo">Painel de Atendimento</p>
+      </div>
+    </div>
+    <div class="relogio" role="group" aria-label="Data e hora atuais">
+      <time id="hora" class="relogio-hora">--:--:--</time>
+      <time id="data" class="relogio-data">Carregando data…</time>
+    </div>
+  </header>
+
+  <main class="conteudo painel-grid">
+    <section class="cartao chamada area-chamada" aria-live="polite" aria-labelledby="titulo-chamada">
+      <h2 id="titulo-chamada" class="chamada-rotulo">Senha chamada</h2>
+      <p class="chamada-linha">
+        <span class="chamada-senha">A-012</span>
+        <span class="chamada-seta" aria-hidden="true">→</span>
+        <span class="chamada-guiche">Guichê 2</span>
+      </p>
+      <p class="chamada-instrucao">Dirija-se ao guichê indicado com seu documento em mãos.</p>
+    </section>
+
+    <section class="cartao area-fila" aria-labelledby="titulo-fila">
+      <h2 id="titulo-fila" class="cartao-titulo">Próximas senhas</h2>
+      <ol class="lista-senhas">
+        <li><span class="senha-codigo">A-013</span><span class="senha-servico">Atendimento geral</span></li>
+        <li><span class="senha-codigo">P-004</span><span class="senha-servico"><span class="etiqueta etiqueta--prioridade">Prioritário</span></span></li>
+        <li><span class="senha-codigo">A-014</span><span class="senha-servico">Atendimento geral</span></li>
+        <li><span class="senha-codigo">B-007</span><span class="senha-servico">Retirada de documentos</span></li>
+        <li><span class="senha-codigo">A-015</span><span class="senha-servico">Atendimento geral</span></li>
+      </ol>
+    </section>
+
+    <section class="cartao area-info" aria-labelledby="titulo-info">
+      <h2 id="titulo-info" class="cartao-titulo">Situação do atendimento</h2>
+      <dl class="estatisticas">
+        <div class="estatistica"><dt>Tempo médio de espera</dt><dd>12 min</dd></div>
+        <div class="estatistica"><dt>Pessoas na fila</dt><dd>8</dd></div>
+        <div class="estatistica"><dt>Guichês abertos</dt><dd>4 de 5</dd></div>
+      </dl>
+    </section>
+
+    <section class="cartao area-ultimas" aria-labelledby="titulo-ultimas">
+      <h2 id="titulo-ultimas" class="cartao-titulo">Últimas chamadas</h2>
+      <ul class="lista-senhas">
+        <li><span class="senha-codigo">A-011</span><span class="senha-servico">Guichê 1</span></li>
+        <li><span class="senha-codigo">P-003</span><span class="senha-servico">Guichê 4</span></li>
+        <li><span class="senha-codigo">B-006</span><span class="senha-servico">Guichê 3</span></li>
+      </ul>
+    </section>
+
+    <section class="cartao area-avisos" aria-labelledby="titulo-avisos">
+      <h2 id="titulo-avisos" class="cartao-titulo">Avisos</h2>
+      <p class="aviso">Atendimento prioritário garantido por lei a idosos, gestantes, lactantes, pessoas com deficiência e pessoas com crianças de colo.</p>
+      <div class="noticias">
+        <span class="noticias-rotulo">Notícias</span>
+        <div class="noticias-faixa">
+          <ul class="noticias-lista">
+            <li>Novo horário: atendimento aos sábados das 8h às 12h a partir de dezembro.</li>
+            <li>Agende seu atendimento pelo site e evite filas.</li>
+            <li>Mantenha seu cadastro atualizado para receber avisos por SMS.</li>
+            <li>Avalie nosso atendimento no totem ao lado da saída.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <ul class="rodape-contatos">
+      <li>Telefone: <a href="tel:+551140000000">(11) 4000-0000</a></li>
+      <li>E-mail: <a href="mailto:atendimento@exemplo.com.br">atendimento@exemplo.com.br</a></li>
+      <li>Av. Central, 1000 — Centro</li>
+      <li>Seg. a sex., das 8h às 17h</li>
+    </ul>
+    <a href="index.html">← Voltar ao início</a>
+  </footer>
+
+  <script src="js/relogio.js"></script>
+</body>
+</html>

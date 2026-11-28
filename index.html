@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Atendimento — Início</title>
+  <meta name="description" content="Páginas do projeto Painel de Atendimento.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="marca">
+      <img class="marca-logo" src="img/logo.svg" alt="Logotipo da Central Atende Mais" width="56" height="56">
+      <div>
+        <h1 class="marca-nome">Central Atende Mais</h1>
+        <p class="marca-subtitulo">Painel de Atendimento</p>
+      </div>
+    </div>
+    <div class="relogio" role="group" aria-label="Data e hora atuais">
+      <time id="hora" class="relogio-hora">--:--:--</time>
+      <time id="data" class="relogio-data">Carregando data…</time>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <h2 class="titulo-pagina">Escolha uma versão do painel</h2>
+    <ul class="menu-paginas">
+      <li>
+        <a href="atendimento.html">
+          <span class="menu-titulo">1. Design inicial</span>
+          <span class="menu-descricao">Senha chamada, próximas senhas, tempo de espera, avisos e notícias.</span>
+        </a>
+      </li>
+      <li>
+        <a href="atendimento2.html">
+          <span class="menu-titulo">2. Carrossel manual</span>
+          <span class="menu-descricao">Vídeos com setas, indicadores e controles. Não toca sozinho.</span>
+        </a>
+      </li>
+      <li>
+        <a href="atendimento3.html">
+          <span class="menu-titulo">3. Carrossel automático</span>
+          <span class="menu-descricao">Avança sozinho a cada 5 segundos ou ao fim do vídeo.</span>
+        </a>
+      </li>
+      <li>
+        <a href="atendimento4.html">
+          <span class="menu-titulo">4. Automático com botões</span>
+          <span class="menu-descricao">Avanço automático com botões de anterior, próximo e pausar.</span>
+        </a>
+      </li>
+      <li>
+        <a href="PainelAtendimento.md">
+          <span class="menu-titulo">Lista de funcionalidades</span>
+          <span class="menu-descricao">O que o painel implementa (PainelAtendimento.md).</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="rodape">
+    <ul class="rodape-contatos">
+      <li>Telefone: <a href="tel:+551140000000">(11) 4000-0000</a></li>
+      <li>E-mail: <a href="mailto:atendimento@exemplo.com.br">atendimento@exemplo.com.br</a></li>
+      <li>Av. Central, 1000 — Centro</li>
+      <li>Seg. a sex., das 8h às 17h</li>
+    </ul>
+    <a href="index.html">← Voltar ao início</a>
+  </footer>
+
+  <script src="js/relogio.js"></script>
+</body>
+</html>

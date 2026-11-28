@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Atendimento — Carrossel com botões</title>
+  <meta name="description" content="Carrossel automático de vídeos com botões de controle.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="marca">
+      <img class="marca-logo" src="img/logo.svg" alt="Logotipo da Central Atende Mais" width="56" height="56">
+      <div>
+        <h1 class="marca-nome">Central Atende Mais</h1>
+        <p class="marca-subtitulo">Painel de Atendimento</p>
+      </div>
+    </div>
+    <div class="relogio" role="group" aria-label="Data e hora atuais">
+      <time id="hora" class="relogio-hora">--:--:--</time>
+      <time id="data" class="relogio-data">Carregando data…</time>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <h2 class="titulo-pagina">Vídeos institucionais</h2>
+    <div class="painel-midia">
+      <section class="cartao carrossel" data-carrossel data-intervalo="5000" aria-roledescription="carrossel" aria-label="Vídeos institucionais em reprodução automática com controles">
+        <div class="carrossel-trilho">
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 de 3">
+            <video src="video1.mp4" muted playsinline preload="auto" aria-label="Vídeo institucional 1">
+              Seu navegador não reproduz vídeos.
+            </video>
+            <figcaption>Conheça nossos serviços — vídeo 1 de 3</figcaption>
+          </figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 de 3">
+            <video src="video2.mp4" muted playsinline preload="auto" aria-label="Vídeo institucional 2">
+              Seu navegador não reproduz vídeos.
+            </video>
+            <figcaption>Como agendar seu atendimento — vídeo 2 de 3</figcaption>
+          </figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 de 3">
+            <video src="video3.mp4" muted playsinline preload="auto" aria-label="Vídeo institucional 3">
+              Seu navegador não reproduz vídeos.
+            </video>
+            <figcaption>Documentos necessários — vídeo 3 de 3</figcaption>
+          </figure>
+          <button type="button" class="seta seta--anterior" data-acao="anterior" aria-label="Vídeo anterior"><span aria-hidden="true">‹</span></button>
+          <button type="button" class="seta seta--proxima" data-acao="proximo" aria-label="Próximo vídeo"><span aria-hidden="true">›</span></button>
+        </div>
+        <div class="indicadores" aria-hidden="true">
+          <span class="indicador"></span>
+          <span class="indicador"></span>
+          <span class="indicador"></span>
+        </div>
+        <p class="carrossel-status visualmente-oculto" aria-live="polite"></p>
+        <div class="controles">
+          <button type="button" class="botao" data-acao="anterior" aria-label="Vídeo anterior"><span aria-hidden="true">‹</span> Anterior</button>
+          <button type="button" class="botao botao--principal" data-acao="alternar" aria-label="Pausar carrossel"><span aria-hidden="true">❚❚</span> Pausar</button>
+          <button type="button" class="botao" data-acao="proximo" aria-label="Próximo vídeo">Próximo <span aria-hidden="true">›</span></button>
+        </div>
+      </section>
+
+      <aside class="cartao chamada chamada--compacta" aria-live="polite" aria-labelledby="titulo-chamada">
+        <h2 id="titulo-chamada" class="chamada-rotulo">Senha chamada</h2>
+        <p class="chamada-linha">
+          <span class="chamada-senha">A-012</span>
+          <span class="chamada-seta" aria-hidden="true">→</span>
+          <span class="chamada-guiche">Guichê 2</span>
+        </p>
+        <p class="chamada-instrucao">Próximas: A-013, P-004, A-014</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <ul class="rodape-contatos">
+      <li>Telefone: <a href="tel:+551140000000">(11) 4000-0000</a></li>
+      <li>E-mail: <a href="mailto:atendimento@exemplo.com.br">atendimento@exemplo.com.br</a></li>
+      <li>Av. Central, 1000 — Centro</li>
+      <li>Seg. a sex., das 8h às 17h</li>
+    </ul>
+    <a href="index.html">← Voltar ao início</a>
+  </footer>
+
+  <script src="js/relogio.js"></script>
+  <script src="js/carrossel.js"></script>
+</body>
+</html>
