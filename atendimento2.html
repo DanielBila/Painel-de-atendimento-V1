@@ -8,7 +8,7 @@
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilo.css">
 </head>
-<body>
+<body data-anunciar>
   <header class="cabecalho">
     <div class="marca">
       <img class="marca-logo" src="img/logo.svg" alt="Logotipo da Central Atende Mais" width="56" height="56">
@@ -68,11 +68,11 @@
       <aside class="cartao chamada chamada--compacta" aria-live="polite" aria-labelledby="titulo-chamada">
         <h2 id="titulo-chamada" class="chamada-rotulo">Senha chamada</h2>
         <p class="chamada-linha">
-          <span class="chamada-senha">A-012</span>
+          <span class="chamada-senha">---</span>
           <span class="chamada-seta" aria-hidden="true">→</span>
-          <span class="chamada-guiche">Guichê 2</span>
+          <span class="chamada-guiche">Aguarde</span>
         </p>
-        <p class="chamada-instrucao">Próximas: A-013, P-004, A-014</p>
+        <p class="chamada-instrucao" data-senhas="resumo">Nenhuma senha na fila</p>
       </aside>
     </div>
   </main>
@@ -84,9 +84,10 @@
       <li>Av. Central, 1000 — Centro</li>
       <li>Seg. a sex., das 8h às 17h</li>
     </ul>
-    <a href="index.html">← Voltar ao início</a>
+    <nav class="rodape-links"><a href="controle.html" target="_blank">Controle de senhas</a> <a href="index.html">← Voltar ao início</a></nav>
   </footer>
 
   <script src="js/relogio.js"></script>
+  <script src="js/senhas.js"></script>
 </body>
 </html>

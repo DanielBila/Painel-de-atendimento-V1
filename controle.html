@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Controle de Senhas</title>
+  <meta name="description" content="Retire senhas e chame a próxima para um guichê.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="marca">
+      <img class="marca-logo" src="img/logo.svg" alt="Logotipo da Central Atende Mais" width="56" height="56">
+      <div>
+        <h1 class="marca-nome">Central Atende Mais</h1>
+        <p class="marca-subtitulo">Controle de senhas</p>
+      </div>
+    </div>
+    <div class="relogio" role="group" aria-label="Data e hora atuais">
+      <time id="hora" class="relogio-hora">--:--:--</time>
+      <time id="data" class="relogio-data">Carregando data…</time>
+    </div>
+  </header>
+
+  <main class="conteudo controle-grid" data-controle>
+    <section class="cartao" aria-labelledby="titulo-retirar">
+      <h2 id="titulo-retirar" class="cartao-titulo">1. Retirar senha</h2>
+      <div class="controle-botoes">
+        <button type="button" class="botao botao--grande" data-senha-acao="gerar" data-tipo="A">A · Atendimento geral</button>
+        <button type="button" class="botao botao--grande" data-senha-acao="gerar" data-tipo="B">B · Retirada de documentos</button>
+        <button type="button" class="botao botao--grande botao--prioridade" data-senha-acao="gerar" data-tipo="P">P · Prioritário</button>
+      </div>
+    </section>
+
+    <section class="cartao" aria-labelledby="titulo-chamar">
+      <h2 id="titulo-chamar" class="cartao-titulo">2. Chamar senha</h2>
+      <div class="controle-botoes">
+        <label class="controle-campo">Guichê
+          <select id="guiche">
+            <option value="1">Guichê 1</option>
+            <option value="2">Guichê 2</option>
+            <option value="3">Guichê 3</option>
+            <option value="4">Guichê 4</option>
+            <option value="5">Guichê 5</option>
+          </select>
+        </label>
+        <button type="button" class="botao botao--grande botao--principal" data-senha-acao="chamar">Chamar próxima</button>
+        <button type="button" class="botao" data-senha-acao="repetir">Chamar novamente</button>
+      </div>
+      <p class="controle-aviso" data-senhas="aviso" role="status" aria-live="polite">Retire uma senha e depois chame a próxima.</p>
+    </section>
+
+    <section class="cartao chamada chamada--compacta" aria-labelledby="titulo-chamada">
+      <h2 id="titulo-chamada" class="chamada-rotulo">Senha chamada</h2>
+      <p class="chamada-linha">
+        <span class="chamada-senha">---</span>
+        <span class="chamada-seta" aria-hidden="true">→</span>
+        <span class="chamada-guiche">Aguarde</span>
+      </p>
+      <p class="chamada-instrucao">Na fila: <span data-senhas="na-fila">0</span> · Espera média: <span data-senhas="espera">—</span></p>
+    </section>
+
+    <section class="cartao" aria-labelledby="titulo-fila">
+      <h2 id="titulo-fila" class="cartao-titulo">Fila de espera</h2>
+      <ol class="lista-senhas" data-senhas="fila-completa"></ol>
+      <div class="controles">
+        <button type="button" class="botao" data-senha-acao="zerar">Zerar fila</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p class="rodape-dica">Dica: abra um painel em outra aba ou janela (ou na TV, no mesmo navegador). Ele atualiza sozinho a cada chamada.</p>
+    <nav class="rodape-links"><a href="atendimento.html" target="_blank">Abrir painel</a> <a href="index.html">← Voltar ao início</a></nav>
+  </footer>
+
+  <script src="js/relogio.js"></script>
+  <script src="js/senhas.js"></script>
+</body>
+</html>

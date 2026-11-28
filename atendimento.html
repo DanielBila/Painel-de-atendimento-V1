@@ -8,7 +8,7 @@
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilo.css">
 </head>
-<body>
+<body data-anunciar>
   <header class="cabecalho">
     <div class="marca">
       <img class="marca-logo" src="img/logo.svg" alt="Logotipo da Central Atende Mais" width="56" height="56">
@@ -27,40 +27,30 @@
     <section class="cartao chamada area-chamada" aria-live="polite" aria-labelledby="titulo-chamada">
       <h2 id="titulo-chamada" class="chamada-rotulo">Senha chamada</h2>
       <p class="chamada-linha">
-        <span class="chamada-senha">A-012</span>
+        <span class="chamada-senha">---</span>
         <span class="chamada-seta" aria-hidden="true">→</span>
-        <span class="chamada-guiche">Guichê 2</span>
+        <span class="chamada-guiche">Aguarde</span>
       </p>
       <p class="chamada-instrucao">Dirija-se ao guichê indicado com seu documento em mãos.</p>
     </section>
 
     <section class="cartao area-fila" aria-labelledby="titulo-fila">
       <h2 id="titulo-fila" class="cartao-titulo">Próximas senhas</h2>
-      <ol class="lista-senhas">
-        <li><span class="senha-codigo">A-013</span><span class="senha-servico">Atendimento geral</span></li>
-        <li><span class="senha-codigo">P-004</span><span class="senha-servico"><span class="etiqueta etiqueta--prioridade">Prioritário</span></span></li>
-        <li><span class="senha-codigo">A-014</span><span class="senha-servico">Atendimento geral</span></li>
-        <li><span class="senha-codigo">B-007</span><span class="senha-servico">Retirada de documentos</span></li>
-        <li><span class="senha-codigo">A-015</span><span class="senha-servico">Atendimento geral</span></li>
-      </ol>
+      <ol class="lista-senhas" data-senhas="proximas"></ol>
     </section>
 
     <section class="cartao area-info" aria-labelledby="titulo-info">
       <h2 id="titulo-info" class="cartao-titulo">Situação do atendimento</h2>
       <dl class="estatisticas">
-        <div class="estatistica"><dt>Tempo médio de espera</dt><dd>12 min</dd></div>
-        <div class="estatistica"><dt>Pessoas na fila</dt><dd>8</dd></div>
+        <div class="estatistica"><dt>Tempo médio de espera</dt><dd data-senhas="espera">—</dd></div>
+        <div class="estatistica"><dt>Pessoas na fila</dt><dd data-senhas="na-fila">0</dd></div>
         <div class="estatistica"><dt>Guichês abertos</dt><dd>4 de 5</dd></div>
       </dl>
     </section>
 
     <section class="cartao area-ultimas" aria-labelledby="titulo-ultimas">
       <h2 id="titulo-ultimas" class="cartao-titulo">Últimas chamadas</h2>
-      <ul class="lista-senhas">
-        <li><span class="senha-codigo">A-011</span><span class="senha-servico">Guichê 1</span></li>
-        <li><span class="senha-codigo">P-003</span><span class="senha-servico">Guichê 4</span></li>
-        <li><span class="senha-codigo">B-006</span><span class="senha-servico">Guichê 3</span></li>
-      </ul>
+      <ul class="lista-senhas" data-senhas="ultimas"></ul>
     </section>
 
     <section class="cartao area-avisos" aria-labelledby="titulo-avisos">
@@ -87,9 +77,10 @@
       <li>Av. Central, 1000 — Centro</li>
       <li>Seg. a sex., das 8h às 17h</li>
     </ul>
-    <a href="index.html">← Voltar ao início</a>
+    <nav class="rodape-links"><a href="controle.html" target="_blank">Controle de senhas</a> <a href="index.html">← Voltar ao início</a></nav>
   </footer>
 
   <script src="js/relogio.js"></script>
+  <script src="js/senhas.js"></script>
 </body>
 </html>

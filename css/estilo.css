@@ -580,6 +580,73 @@ label:focus-visible {
   list-style: none;
 }
 
+.rodape-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.rodape-dica {
+  margin: 0;
+}
+
+/* ---------- Controle de senhas (controle.html) ---------- */
+
+.controle-grid {
+  display: grid;
+  gap: var(--espaco);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.controle-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.botao--grande {
+  min-height: 56px;
+  padding: 12px 22px;
+  font-size: 1.1rem;
+}
+
+.botao--prioridade {
+  border-color: var(--cor-prioridade);
+  color: var(--cor-prioridade);
+}
+
+.controle-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+}
+
+.controle-campo select {
+  min-height: 56px;
+  padding: 8px 14px;
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background: var(--cor-superficie-2);
+  color: var(--cor-texto);
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+.controle-aviso {
+  margin: 14px 0 0;
+  color: var(--cor-sucesso);
+  font-weight: 600;
+}
+
+.lista-vazia {
+  color: var(--cor-texto-suave);
+  font-style: italic;
+}
+
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 900px) {
@@ -593,7 +660,8 @@ label:focus-visible {
       "avisos";
   }
 
-  .painel-midia {
+  .painel-midia,
+  .controle-grid {
     grid-template-columns: 1fr;
   }
 }
